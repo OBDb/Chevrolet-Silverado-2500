@@ -138,9 +138,11 @@ supported_commands_by_ecu:
   - DB33.010C:RPM
   - DB33.0110:MAF
   - DB33.0111:TP
+  - DB33.012F:FLI
   - DB33.0131:CLR_DIST
   - DB33.0143:LOAD_ABS
   - DB33.0144:EQ_RAT
+  - DB33.01A6:ODO
 unsupported_commands_by_ecu:
   "241":
   - 241.641.224005:SILVERADO_2500_TID_FL
