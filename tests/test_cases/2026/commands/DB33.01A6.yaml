@@ -3,3 +3,27 @@ test_cases:
 - expected_values:
     ODO: 6585.2
   response: 18DAF1110641A60001013C
+- expected_values:
+    ODO: 6875.5
+  response: 18DAF1110641A600010C93
+- expected_values:
+    ODO: 6875.6
+  response: 18DAF1110641A600010C94
+- expected_values:
+    ODO: 6875.9
+  response: 18DAF1110641A600010C97
+- expected_values:
+    ODO: 6876.5
+  response: 18DAF1110641A600010C9D
+- expected_values:
+    ODO: 6877.2
+  response: 18DAF1110641A600010CA4
+- expected_values:
+    ODO: 6877.5
+  response: 18DAF1110641A600010CA7
+- expected_values:
+    ODO: 6878
+  response: 18DAF1110641A600010CAC
+- expected_values:
+    ODO: 6878.1
+  response: 18DAF1110641A600010CAD

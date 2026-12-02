@@ -3,3 +3,27 @@ test_cases:
 - expected_values:
     FLI: 41.56863
   response: 18DAF11103412F6A
+- expected_values:
+    FLI: 80
+  response: 18DAF11103412FCC
+- expected_values:
+    FLI: 80.78431
+  response: 18DAF11103412FCE
+- expected_values:
+    FLI: 81.17647
+  response: 18DAF11103412FCF
+- expected_values:
+    FLI: 81.56863
+  response: 18DAF11103412FD0
+- expected_values:
+    FLI: 83.13725
+  response: 18DAF11103412FD4
+- expected_values:
+    FLI: 83.92157
+  response: 18DAF11103412FD6
+- expected_values:
+    FLI: 84.31373
+  response: 18DAF11103412FD7
+- expected_values:
+    FLI: 85.09804
+  response: 18DAF11103412FD9
