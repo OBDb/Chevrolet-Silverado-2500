@@ -1,8 +1,8 @@
 command_id: DA18.2AF118.221940|fc=1,c=14
 test_cases:
 - expected_values:
-    SILVERADO_2500_TFT: 18
-  response: 142AF118046219403A
+    SILVERADO_2500_TFT: 5
+  response: 142AF118046219402D
 - expected_values:
     SILVERADO_2500_TFT: 77
   response: 142AF1180462194075
