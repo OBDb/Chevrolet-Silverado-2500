@@ -4,9 +4,6 @@ test_cases:
     SILVERADO_ODO_V2: 23193.03125
   response: 18DAF1400762448F0016A642
 - expected_values:
-    SILVERADO_ODO_V2: 23244.01562
-  response: 18DAF1400762448F0016B301
-- expected_values:
     SILVERADO_ODO_V2: 23551.45312
   response: 18DAF1400762448F0016FFDD
 - expected_values:
@@ -15,6 +12,9 @@ test_cases:
 - expected_values:
     SILVERADO_ODO_V2: 23763.98438
   response: 18DAF1400762448F001734FF
+- expected_values:
+    SILVERADO_ODO_V2: 23840
+  response: 18DAF1400762448F00174800
 - expected_values:
     SILVERADO_ODO_V2: 48293.59375
   response: 18DAF1400762448F002F2966
